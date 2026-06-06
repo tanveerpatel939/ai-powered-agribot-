@@ -273,7 +273,16 @@ function App() {
 
     return () => clearTimeout(timer);
 
-  }, []);
+
+  }, [
+  ai.detected,
+  ai.status,
+  pump,
+  rainTomorrow,
+  sensor.humidity,
+  sensor.soil,
+  sensor.temperature
+]);
 
   // ---------------- ROBOT ----------------
 
